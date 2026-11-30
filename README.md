@@ -250,6 +250,6 @@ Canadian-Retail-Market-Intelligence/
 
 ## Team Members
 
-- Quan Yuan - Data Analysis Lead
-- Jiya Kiran Khadgi - Business Analysis & Documentation Lead
-- Santiago Pinzon Niño - Data Management & Database Lead
+- Quan Yuan - Data Management & Database Lead
+- Jiya Kiran Khadgi - Documentation Lead
+- Santiago Pinzon Niño - Data Analysis & Business Analysis Lead
