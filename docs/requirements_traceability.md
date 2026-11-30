@@ -15,7 +15,7 @@ The supplied PDFs are preserved as authored. This mapping explains how the repos
 | NFR-03 Security | Prompted/environment credentials; no credentials in added code | Configure access on each actual deployment |
 | NFR-04 Performance | Date/geography/industry indexes; batch import | Formal benchmarks and dashboard responsiveness not yet assessed |
 | NFR-05 Reliability | Repeat import is read-only when snapshot matches; failures roll back | Changed snapshots use a separate rebuild database |
-| NFR-06 Maintainability | Relative paths, documented schema/import and tests | Existing exploratory notebooks retain original local paths |
+| FR-06 Present market trends | Power BI report with three interactive pages, MySQL Import-mode connectivity, DAX measures and dashboard screenshots in visualization/ | Final dashboard-to-SQL reconciliation, refresh verification and application acceptance testing |
 | NFR-07 Compliance | Original source files and per-article URLs retained | Team must verify source-use requirements for subsequent collection |
 
 ## Document clarifications for the next revision
@@ -24,4 +24,4 @@ The supplied PDFs are preserved as authored. This mapping explains how the repos
 2. Design section 7.2 describes calculating frequency. The cleaned CSV retains frequency as preparation evidence; MySQL stores mention counts and calculates frequency in a view. The importer requires positive word counts and rejects invalid articles instead of treating division by zero as meaningful zero frequency.
 3. The date table contains observed publication dates, with generated year/month/quarter. It is not linked to retail dates in ERD 1.0.
 4. Shared geography keys do not establish comparable reporting periods or units. Articles have no source-defined record-level mapping to individual retail/economic observations.
-5. The supplied dashboard layouts are a design, not evidence of a deployed Power BI dashboard.
+5. The original Design document contains proposed dashboard layouts. The implemented Power BI report is now available at visualization/Canadian_Retail_Market_Intelligence.pbix, together with screenshots and execution instructions. 
